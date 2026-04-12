@@ -46,6 +46,43 @@ h1 {
     100% { color: violet; }
 }
 
+h2 {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    letter-spacing: 1px;
+    text-shadow:
+        -1px -1px 0 #000,
+        1px -1px 0 #000,
+        -1px 1px 0 #000,
+        1px 1px 0 #000,
+        0 0 5px #000,
+        1px 1px 0 rgb(255, 255, 255)505,
+        2px 2px 0 #000;
+}
+
+p {
+    font-family: 'Microsoft Sans Serif', 'Arial ', sans-serif;
+    font-size: 18px;
+    color: #ffffff;
+    text-shadow:
+        -1px -1px 0 #000,
+        1px -1px 0 #000,
+        -1px 1px 0 #000,
+        1px 1px 0 #000,
+        0 0 5px #000;
+}
+
+ul {
+    font-family: 'Microsoft Sans Serif', 'Arial ', sans-serif;
+    font-size: 18px;
+    color: #000000;
+    text-shadow:
+        -1px -1px 0 #ffffff,
+        1px -1px 0 #000,
+        -1px 1px 0 #000,
+        1px 1px 0 #ffffff,
+        0 0 5px #000;
+}
+
 .right-image {
     width: 350px;
     height: 500px;
