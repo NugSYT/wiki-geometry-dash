@@ -34,6 +34,7 @@ h1 {
         2px 2px 0 #fff,
         4px 4px 0 #000;
     animation: rainbow 3s infinite;
+    width: 400px;
 }
 
 @keyframes rainbow {
@@ -99,4 +100,36 @@ ul {
     width: 200px;
     height: 300px;
     margin-bottom: 120px;
-}   
+}
+
+.logo-de-sesion {
+    width: 100px;
+    height: 100px;
+    margin-top: 20px;
+    display: flex;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 150px;
+}
+
+.otro-gif {
+    width: 1235px;
+    height: 200px;
+}
+
+li {
+    margin: 20px;
+}
+
+header div ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
